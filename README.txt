@@ -1,0 +1,1 @@
+LIDER TRADER X PWA source package. Host on HTTPS, then open in Safari > Share > Add to Home Screen. TradingView chart needs internet. OTC feed not configured. Academy chapters are placeholders except the psychology chapter drawn from the supplied book excerpt. Journal is local to this browser. This is source code, not yet hosted or installed. © LIDER.
