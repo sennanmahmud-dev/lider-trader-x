@@ -1,0 +1,57 @@
+{
+  "expo": {
+    "name": "LIDER TRADER X",
+    "slug": "lider-trader-x",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "lidertraderx",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "extra": {
+      "supportsRTL": true,
+      "author": "Mahmoud Sennan",
+      "copyright": "© Mahmoud Sennan — LIDER TRADER. All Rights Reserved.",
+      "officialTelegram": "https://t.me/lider_q",
+      "eas": {
+        "projectId": "REPLACE_WITH_EAS_PROJECT_ID"
+      }
+    },
+    "splash": {
+      "backgroundColor": "#070D19",
+      "resizeMode": "contain"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.mahmoudsennan.lidertraderx",
+      "infoPlist": {
+        "CFBundleDevelopmentRegion": "ar",
+        "CFBundleAllowMixedLocalizations": true,
+        "NSPhotoLibraryUsageDescription": "تحتاج LIDER TRADER X إلى إذن الصور لإرفاق لقطات الشاشة في سجل التداول.",
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "package": "com.mahmoudsennan.lidertraderx",
+      "adaptiveIcon": {
+        "backgroundColor": "#070D19"
+      },
+      "permissions": [
+        "android.permission.INTERNET",
+        "android.permission.READ_MEDIA_IMAGES"
+      ]
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      [
+        "expo-localization",
+        {
+          "supportedLocales": {
+            "ios": ["ar", "en"],
+            "android": ["ar", "en"]
+          }
+        }
+      ]
+    ]
+  }
+}
